@@ -28,6 +28,10 @@ const frontmatter = {
 ---
 <Page frontmatter={frontmatter}>
   <h1>research</h1>
+  <nav class="sections" aria-label="Sections on this page">
+    {sections.map(([heading]) => <a href={`#${slug(heading)}`}>{heading}</a>)}
+    <a href="#research-grants">research grants</a>
+  </nav>
   <Intro />
   {sections.map(([heading, type]) => (
     <>
