@@ -1,0 +1,22 @@
+---
+// How one publication is written out on the page.
+import { marked } from 'marked';
+
+const { p } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const href = p.link?.startsWith('/') ? base + p.link : p.link;
+const md = (s) => marked.parseInline(String(s));
+const when = p.date ?? p.year;
+const pages = p.pages ? `: ${p.pages}` : '';
+---
+{p.type === 'review' ? (
+  <li>
+    Review of {p.authors}, {href ? <a href={href}>{p.title}</a> : <em>{p.title}</em>}. For <Fragment set:html={md(p.venue)} /> ({when}){pages}.
+    {p.note && <Fragment set:html={' ' + md(p.note)} />}
+  </li>
+) : (
+  <li>
+    {p.authors}, {href ? <a href={href}>{p.title}</a> : <em>{p.title}</em>}, <Fragment set:html={md(p.venue)} /> ({when}){pages}.
+    {p.note && <Fragment set:html={' ' + md(p.note)} />}
+  </li>
+)}

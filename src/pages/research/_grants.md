@@ -1,0 +1,3 @@
+- General Research Fund (GRF), Research Grant Council of Hong Kong (2018-2020). Grant for research on global internet platforms, jurisdiction and free flow of information
+- C-Grant, C-Centre, Chinese University of Hong Kong (2016). Seed grant for research on personal data protection in Hong Kong
+- MacArthur Foundation, Grant (2017-8) for research on journalism and digital security

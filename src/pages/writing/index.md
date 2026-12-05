@@ -1,12 +1,12 @@
 ---
 layout: ../../layouts/Page.astro
-title: essays and other writings
+title: writing
 description: "Essays and op-eds by Lokman Tsui."
 ---
 
-# essays and other writings
+# writing
 
-See also [home away from home](/select-essays-and-other-writings/home-away-from-home/), my column for the hong konger.
+See also [home away from home](/writing/home-away-from-home/), my column for the hong konger.
 
 - [Between global authoritarianism, technology, and people power](https://akademie.dw.com/en/between-global-authoritarianism-technology-and-people-power/a-67388037), Deutsche Welle Akademie (December 5, 2023)
 - [Is There Any Hope for Hong Kong? Reflections on the History of Protests in Hong Kong through the "Movie Blue Island"](https://www.iias.asia/the-newsletter/article/there-any-hope-hong-kong-reflections-history-protests-hong-kong-through), International Institute for Asian Studies (Newsletter 95 Summer 2023).
