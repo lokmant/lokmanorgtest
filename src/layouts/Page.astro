@@ -139,6 +139,11 @@ const pageTitle = title === "about" ? "Lokman Tsui 徐洛文" : `${title} · Lok
   .placeholder.draft { background: #fff8e6; border-color: #d4a73a; }
   .missing { color: #999; }
 
+  /* folded years on the media page */
+  details { margin: 0.4rem 0; }
+  summary { cursor: pointer; font-weight: 700; color: #555; }
+  details[open] summary { margin-bottom: 0.5rem; }
+
   footer {
     display: flex;
     flex-wrap: wrap;
