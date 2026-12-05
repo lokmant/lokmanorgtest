@@ -1,0 +1,55 @@
+
+://keybase.io/lokman
+--------------------------------------------------------------------
+
+I hereby claim:
+
+  * I am an admin of http://www.lokman.org
+  * I am lokman (https://keybase.io/lokman) on keybase.
+  * I have a public key ASCuO-x0BbUQxLCXLlilRc-HTDPi382CTcrCQ9OmlCj7SQo
+
+To do so, I am signing this object:
+
+{
+    "body": {
+        "key": {
+            "eldest_kid": "0120ae3bec7405b510c4b0972e58a545cf874c33e2dfcd824dcac243d3a69428fb490a",
+            "host": "keybase.io",
+            "kid": "0120ae3bec7405b510c4b0972e58a545cf874c33e2dfcd824dcac243d3a69428fb490a",
+            "uid": "47e04d1d70141c26486707001ef67119",
+            "username": "lokman"
+        },
+        "service": {
+            "hostname": "www.lokman.org",
+            "protocol": "http:"
+        },
+        "type": "web_service_binding",
+        "version": 1
+    },
+    "client": {
+        "name": "keybase.io go client",
+        "version": "1.0.18"
+    },
+    "ctime": 1486610788,
+    "expire_in": 504576000,
+    "merkle_root": {
+        "ctime": 1486610778,
+        "hash": "029fc4462e2f32ed835a3e49574454a3fbdb380697b3c1aee4f8e9c99f10a505cfc80b0ef6e069d8b23d58d695d819ce0d27f7387012704deb37ce08117a3675",
+        "seqno": 852029
+    },
+    "prev": "69e35052b77d8aa68a1ad90529b14375083422c524958f4d443bfb2a8ac28305",
+    "seqno": 7,
+    "tag": "signature"
+}
+
+which yields the signature:
+
+hKRib2R5hqhkZXRhY2hlZMOpaGFzaF90eXBlCqNrZXnEIwEgrjvsdAW1EMSwly5YpUXPh0wz4t/Ngk3KwkPTppQo+0kKp3BheWxvYWTFAvN7ImJvZHkiOnsia2V5Ijp7ImVsZGVzdF9raWQiOiIwMTIwYWUzYmVjNzQwNWI1MTBjNGIwOTcyZTU4YTU0NWNmODc0YzMzZTJkZmNkODI0ZGNhYzI0M2QzYTY5NDI4ZmI0OTBhIiwiaG9zdCI6ImtleWJhc2UuaW8iLCJraWQiOiIwMTIwYWUzYmVjNzQwNWI1MTBjNGIwOTcyZTU4YTU0NWNmODc0YzMzZTJkZmNkODI0ZGNhYzI0M2QzYTY5NDI4ZmI0OTBhIiwidWlkIjoiNDdlMDRkMWQ3MDE0MWMyNjQ4NjcwNzAwMWVmNjcxMTkiLCJ1c2VybmFtZSI6Imxva21hbiJ9LCJzZXJ2aWNlIjp7Imhvc3RuYW1lIjoid3d3Lmxva21hbi5vcmciLCJwcm90b2NvbCI6Imh0dHA6In0sInR5cGUiOiJ3ZWJfc2VydmljZV9iaW5kaW5nIiwidmVyc2lvbiI6MX0sImNsaWVudCI6eyJuYW1lIjoia2V5YmFzZS5pbyBnbyBjbGllbnQiLCJ2ZXJzaW9uIjoiMS4wLjE4In0sImN0aW1lIjoxNDg2NjEwNzg4LCJleHBpcmVfaW4iOjUwNDU3NjAwMCwibWVya2xlX3Jvb3QiOnsiY3RpbWUiOjE0ODY2MTA3NzgsImhhc2giOiIwMjlmYzQ0NjJlMmYzMmVkODM1YTNlNDk1NzQ0NTRhM2ZiZGIzODA2OTdiM2MxYWVlNGY4ZTljOTlmMTBhNTA1Y2ZjODBiMGVmNmUwNjlkOGIyM2Q1OGQ2OTVkODE5Y2UwZDI3ZjczODcwMTI3MDRkZWIzN2NlMDgxMTdhMzY3NSIsInNlcW5vIjo4NTIwMjl9LCJwcmV2IjoiNjllMzUwNTJiNzdkOGFhNjhhMWFkOTA1MjliMTQzNzUwODM0MjJjNTI0OTU4ZjRkNDQzYmZiMmE4YWMyODMwNSIsInNlcW5vIjo3LCJ0YWciOiJzaWduYXR1cmUifaNzaWfEQBXUaoXKEgE5wZtAZq6GsrKidqLLGQlAaTvziB/jqnnbUM/5Kh3Q8Y5u6YQB25rVhU2MaFRQCyBxN9A/ayt4Uwuoc2lnX3R5cGUgpGhhc2iCpHR5cGUIpXZhbHVlxCDAZS/ou0U4WM03MOHUOfaaXtOeTQtf61yJAkYmzsO0/aN0YWfNAgKndmVyc2lvbgE=
+
+And finally, I am proving ownership of this host by posting or
+appending to this document.
+
+View my publicly-auditable identity here: https://keybase.io/lokman
+
+==================================================================
+
