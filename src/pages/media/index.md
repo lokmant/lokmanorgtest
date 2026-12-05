@@ -114,14 +114,17 @@ description: "Interviews and media appearances by Lokman Tsui: video, podcasts a
 
 </details>
 
-<details>
-<summary>2019 (20)</summary>
+### 2019
 
 - [How Your Phone Betrays Democracy](https://www.nytimes.com/interactive/2019/12/21/opinion/location-data-democracy-protests.html), The New York Times (December 21, 2019)
 - [Giant rally marks six months of Hong Kong's democracy protests](https://www.aljazeera.com/news/2019/12/8/giant-rally-marks-six-months-of-hong-kongs-democracy-protests), Al-Jazeera (December 8, 2019)
 - ['The Entire System Is Designed to Suppress Us.' What the Chinese Surveillance State Means for the Rest of the World](https://time.com/5735411/china-surveillance-privacy-issues/), Time (November 21, 2019)
 - [University heads criticise government over campus battles](https://www.universityworldnews.com/post.php?story=20191120144805155), University World News (November 20, 2019)
 - [China and Taiwan clash over Wikipedia edits](https://www.bbc.com/news/technology-49921173), BBC (October 5, 2019)
+
+<details>
+<summary>more from 2019 (15)</summary>
+
 - [Hong Kong Takes Symbolic Stand Against China's High-Tech Controls](https://www.nytimes.com/2019/10/03/technology/hong-kong-china-tech-surveillance.html), The New York Times (October 3, 2019)
 - [Hong Kong protesters personal data leaked by Russian website](https://www.dw.com/en/hong-kong-protesters-personal-data-leaked-by-russian-website/a-50515519), Deutsche Welle (September 20, 2019)
 - [The new battle in Hong Kong isn't on the streets; it's in the apps](https://www.technologyreview.com/2019/09/10/102646/the-new-battle-in-hong-kong-isnt-on-the-streets-its-in-the-apps/), MIT Technology Review (September 10, 2019)
