@@ -16,11 +16,26 @@ const here = Astro.url.pathname;
 // The menu. Each line is: label, address.
 const menu = [
   ["about", "/"],
-  ["academic work", "/academic-work/"],
-  ["essays and other writings", "/select-essays-and-other-writings/"],
-  ["media appearances", "/multimedia-appearances/"],
+  ["research", "/research/"],
+  ["writing", "/writing/"],
+  ["media", "/media/"],
+  ["teaching", "/teaching/"],
+  ["中文", "/zh/"],
   ["cv", "/docs/2026-cv.pdf"],
 ];
+
+// Links in the footer. Each line is: label, address.
+// PLACEHOLDER: Google Scholar and ORCID addresses still needed.
+const links = [
+  ["Bluesky", "https://bsky.app/profile/lokman.org"],
+  ["Google Scholar", ""],
+  ["ORCID", ""],
+  ["NTU", "https://scholars.lib.ntu.edu.tw/handle/123456789/736191"],
+  ["Citizen Lab", "https://citizenlab.ca/person/lokman-tsui/"],
+];
+
+// Keep search engines away from the test site; lokman.org itself gets indexed.
+const isTest = base !== "";
 const isCurrent = (href) =>
   href === "/" ? here === base + "/" || here === base : here.startsWith(base + href);
 
@@ -38,6 +53,7 @@ const pageTitle = title === "about" ? "Lokman Tsui 徐洛文" : `${title} · Lok
     <meta property="og:description" content={description} />
     <meta property="og:image" content={new URL(base + "/images/lokman.png", Astro.site)} />
     <link rel="icon" href={base + "/favicon.ico"} />
+    {isTest && <meta name="robots" content="noindex, nofollow" />}
   </head>
   <body>
     <header>
@@ -55,6 +71,9 @@ const pageTitle = title === "about" ? "Lokman Tsui 徐洛文" : `${title} · Lok
 
     <footer>
       <a href="mailto:lokmantsui@protonmail.com">lokmantsui@protonmail.com</a>
+      {links.map(([label, href]) =>
+        href ? <a href={href}>{label}</a> : <span class="missing">{label} (link needed)</span>
+      )}
     </footer>
   </body>
 </html>
@@ -106,7 +125,22 @@ const pageTitle = title === "about" ? "Lokman Tsui 徐洛文" : `${title} · Lok
   /* the portrait at the top of the about page */
   main > p:first-child img { display: block; width: min(100%, 360px); }
 
+  /* grey boxes marking text still to be written or decided */
+  .placeholder {
+    margin: 1rem 0;
+    padding: 0.75rem 1rem;
+    border: 1px dashed #999;
+    background: #f4f4f4;
+    color: #444;
+    font-size: 0.9rem;
+  }
+  .placeholder.draft { background: #fff8e6; border-color: #d4a73a; }
+  .missing { color: #999; }
+
   footer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1.2rem;
     padding: 1.5rem 0 3rem;
     border-top: 1px solid #ddd;
     font-size: 0.9rem;

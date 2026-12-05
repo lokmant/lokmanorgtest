@@ -1,0 +1,40 @@
+---
+// The research page. The publication lists come from src/data/publications.yaml;
+// the text at the top and the grants at the bottom are in the two _*.md files next to this one.
+import Page from '../../layouts/Page.astro';
+import Publication from '../../components/Publication.astro';
+import { getCollection } from 'astro:content';
+import { Content as Intro } from './_intro.md';
+import { Content as Grants } from './_grants.md';
+
+const all = (await getCollection('publications')).map((e) => e.data);
+// newest first; entries from the same year keep the order they have in the file
+const byType = (t) => all.map((p, i) => ({ p, i })).filter(({ p }) => p.type === t)
+  .sort((a, b) => b.p.year - a.p.year || a.i - b.i).map(({ p }) => p);
+
+const sections = [
+  ['dissertation', 'dissertation'],
+  ['journal articles', 'article'],
+  ['books', 'book'],
+  ['book chapters', 'chapter'],
+  ['research reports', 'report'],
+  ['book reviews', 'review'],
+];
+const slug = (s) => s.replace(/\s+/g, '-');
+const frontmatter = {
+  title: 'research',
+  description: 'Publications by Lokman Tsui: journal articles, books, book chapters, research reports and book reviews.',
+};
+---
+<Page frontmatter={frontmatter}>
+  <h1>research</h1>
+  <Intro />
+  {sections.map(([heading, type]) => (
+    <>
+      <h2 id={slug(heading)}>{heading}</h2>
+      <ul>{byType(type).map((p) => <Publication p={p} />)}</ul>
+    </>
+  ))}
+  <h2 id="research-grants">research grants</h2>
+  <Grants />
+</Page>

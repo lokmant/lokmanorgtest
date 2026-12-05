@@ -1,10 +1,10 @@
 ---
 layout: ../../layouts/Page.astro
-title: media appearances
+title: media
 description: "Interviews and media appearances by Lokman Tsui: video, podcasts and news media."
 ---
 
-# media appearances
+# media
 
 ## videos
 

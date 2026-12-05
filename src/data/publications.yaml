@@ -1,0 +1,248 @@
+# Academic publications. One entry per item; the research page is built from this file.
+#
+# Fields:
+#   type:     article | book | chapter | report | review | dissertation
+#   authors:  as you want them shown (for a review: the reviewed book's author)
+#   title:    the title (for a review: the reviewed book's title)
+#   link:     optional web address
+#   venue:    where it appeared; *asterisks* make italics
+#   year:     a number, used for sorting (newest first)
+#   date:     optional; shown instead of the year, e.g. "July 13, 2023"
+#   pages:    optional
+#   note:     optional extra text; *italics* and [links](https://...) work
+#   selected: optional; true puts it in the selected list on the homepage
+#
+# Tip: put quotes around any text that contains a colon followed by a space.
+
+- type: dissertation
+  authors: Lokman Tsui
+  title: A Journalism of Hospitality
+  link: /research/dissertation/
+  venue: Annenberg School for Communication, University of Pennsylvania
+  year: 2010
+  note: Awarded the Gene Burd Journalism Research Prize for Best Dissertation in Journalism Studies, International Communication Association.
+
+# --- journal articles ---
+
+- type: article
+  authors: Masashi Crete-Nishihata and Lokman Tsui
+  title: "“The truth of what’s happening”: How Tibetan exile media develop and maintain journalistic authority"
+  link: https://doi.org/10.1177/14648849211044899
+  venue: "*Journalism*"
+  year: 2023
+
+- type: article
+  authors: Lokman Tsui and Francis Lee
+  title: "How Journalists Understand the Threats and Opportunities of New Technologies: a study of security mindsets and its implications for press freedom"
+  link: https://doi.org/10.1177/1464884919849418
+  venue: "*Journalism* 22:6"
+  year: 2021
+  pages: 1317-1339
+
+- type: article
+  authors: Masashi Crete-Nishihata, Josh Oliver, Christopher Parsons, Dawn Walker, Lokman Tsui and Ron Deibert
+  title: "Distributed Tribes: The information security sub-cultures of journalism"
+  link: https://doi.org/10.1080/21670811.2020.1777882
+  venue: "*Digital Journalism* 8:8"
+  year: 2020
+  pages: 1068-1091
+
+- type: article
+  authors: Amanda Meng, Carl DiSalvo, Lokman Tsui and Michael Best
+  title: "The Social Impact of Open Government Data in Hong Kong: Umbrella movement protests and adversarial politics"
+  link: https://doi.org/10.1080/01972243.2019.1613464
+  venue: "*The Information Society* 35:4"
+  year: 2019
+  pages: 216-228
+
+- type: article
+  authors: Lokman Tsui
+  title: The Importance of Digital Security to Securing Press Freedom
+  link: https://doi.org/10.1177/1464884918809276
+  venue: "*Journalism* 20:1"
+  year: 2019
+  pages: 80-82
+
+- type: article
+  authors: Lokman Tsui and Stuart Hargreaves
+  title: "Who Decides What is Personal Data? Testing the Access Principle with Telecommunication Companies Internet Providers in Hong Kong"
+  link: https://ijoc.org/index.php/ijoc/article/view/8232
+  venue: "*International Journal of Communication* 13"
+  year: 2019
+  pages: 1684-1698
+
+- type: article
+  authors: Shen Fei and Lokman Tsui
+  title: "Revisiting the Asian Values Thesis: An Empirical Study of Asian Values, Internet Use, and Support for Freedom of Expression in 11 Societies"
+  link: https://online.ucpress.edu/as/article-abstract/58/3/535/25036/Revisiting-the-Asian-Values-ThesisAn-Empirical
+  venue: "*Asian Survey* 58:3"
+  year: 2018
+  pages: 535-556
+
+- type: article
+  authors: Oscar Gandy and Lokman Tsui
+  title: On Personal Data Protection, Privacy and Surveillance
+  link: https://www.asc.upenn.edu/news-events/news/lokman-tsui-phd-10-interviews-oscar-gandy-personal-data-protection-privacy-and-surveillance
+  venue: "*Communication & Society* 43"
+  year: 2018
+  pages: 1-34
+
+- type: article
+  authors: Stuart Hargreaves and Lokman Tsui
+  title: "IP Addresses as Personal Data Under Hong Kong’s Privacy Law: An Introduction to the Access My Info HK Project"
+  link: http://classic.austlii.edu.au/au/journals/JlLawInfoSci/2017/4.html
+  venue: "*Journal of Law, Information & Science* 25:2"
+  year: 2017
+
+- type: article
+  authors: Lokman Tsui
+  title: "The Coming Colonization of Hong Kong Cyberspace: Government Response to the Use of New Technologies by the Umbrella Movement"
+  link: https://www.tandfonline.com/doi/abs/10.1080/17544750.2015.1058834
+  venue: "*Chinese Journal of Communication* 8:4"
+  year: 2015
+  pages: 1-9
+
+- type: article
+  authors: Lokman Tsui
+  title: "An Inadequate Metaphor: The Great Firewall and Chinese Internet Censorship"
+  link: http://www.worlddialogue.org/content.php?id=400
+  venue: "*Global Dialogue* 9:1-2"
+  year: 2007
+  pages: 60-68
+
+- type: article
+  authors: Lokman Tsui
+  title: "Introduction to the special issue “The Sociopolitical Internet in China”"
+  link: /sociopoliticalinternetinchina.pdf
+  venue: "*China Information* 19:2"
+  year: 2005
+  pages: 181-188
+  note: I was also the guest editor of this special issue.
+
+- type: article
+  authors: Lokman Tsui
+  title: "The Taste of Information: State Attempts to Control the Internet"
+  link: http://www.iias.nl/iiasn/33/IC_TheTaste.pdf
+  venue: "*International Institute for Asian Studies Newsletter* 33"
+  year: 2004
+  pages: "8"
+  note: Part of a theme issue on the Internet in China, including contributions from Randy Kluver, Guobin Yang, Jens Damm and Ian Weber & Lu Jia.
+
+- type: article
+  authors: Lokman Tsui
+  title: "The Panopticon as the Antithesis of a Space of Freedom: Control and Regulation of the Internet in China"
+  venue: "*China Information* 17:2"
+  year: 2003
+  pages: 65-82
+
+# --- books ---
+
+- type: book
+  authors: Joseph Turow and Lokman Tsui (eds)
+  title: "The Hyperlinked Society: Questioning Connections in the Digital Age"
+  link: http://hdl.handle.net/2027/spo.5680986.0001.001
+  venue: "University of Michigan Press: Ann Arbor, MI"
+  year: 2008
+
+# --- book chapters ---
+
+- type: chapter
+  authors: Lokman Tsui and Milan Ismangil
+  title: "Beijing: from reactive to proactive global information control"
+  link: https://www.amnesty.nl/content/uploads/2020/02/STATEGIC-STUDIES-CHINA_webversie.pdf?x49297
+  venue: "in Ismangil, van der Schaaf and Deklerck (eds), *Shifting Power and Human Rights Diplomacy: China*, Strategic Studies initiated by Amnesty International Netherlands"
+  year: 2020
+  pages: 109-118
+
+- type: chapter
+  authors: Lokman Tsui
+  title: Rethinking Journalism Through Technology
+  venue: "in Barbie Zelizer (ed), *The Changing Faces of Journalism*, Routledge: London"
+  year: 2009
+  pages: 53-56
+
+- type: chapter
+  authors: Lokman Tsui
+  title: Entry on Audio/Video Streaming
+  venue: "*Encyclopedia of Journalism*, Routledge"
+  year: 2009
+
+- type: chapter
+  authors: Lokman Tsui
+  title: Hyperlinks in Newspapers and Blogs
+  link: http://hdl.handle.net/2027/spo.5680986.0001.001
+  venue: "in Joseph Turow and Lokman Tsui (eds), *The Hyperlinked Society: Questioning Connections in the Digital Age*, University of Michigan Press: Ann Arbor, MI"
+  year: 2008
+  pages: 70-85
+
+- type: chapter
+  authors: Lokman Tsui
+  title: Global Voices and Bridgeblogs
+  venue: "in Kate Coyer, Tony Dowmunt, Alan Fountain (eds), *Alternative Media Handbook*, Routledge: London"
+  year: 2007
+
+# --- research reports ---
+
+- type: report
+  authors: Eric Lai, Lokman Tsui and Tom Kellogg
+  title: "National Security Deference or National Security Domination? The “Glory to Hong Kong” Injunction Saga and Hong Kong’s Compromised Judiciary"
+  link: https://www.law.georgetown.edu/law-asia/wp-content/uploads/sites/31/2024/12/241204_GTHK-Injunction-Analysis_FINAL.pdf
+  venue: The Center for Asian Law at Georgetown University
+  year: 2024
+  date: December 2024
+
+- type: report
+  authors: Alberto Fittarelli and Lokman Tsui
+  title: "Beautiful Bauhinia: “HKLeaks” – The Use of Covert and Overt Online Harassment Tactics to Repress 2019 Hong Kong Protests"
+  link: https://citizenlab.ca/2023/07/hkleaks-covert-and-overt-online-harassment-tactics-to-repress-the-2019-hong-kong-protests/
+  venue: The Citizen Lab at the University of Toronto
+  year: 2023
+  date: July 13, 2023
+
+- type: report
+  authors: Masashi Crete-Nishihata, Jeffrey Knockel, Blake Miller, Jason Q. Ng, Lotus Ruan, Lokman Tsui and Rohan Xiong
+  title: "Remembering Liu Xiaobo: analyzing censorship of the death of Liu Xiaobo on Wechat and Weibo"
+  link: https://citizenlab.ca/2017/07/analyzing-censorship-of-the-death-of-liu-xiaobo-on-wechat-and-weibo/
+  venue: The Citizen Lab at the University of Toronto
+  year: 2017
+  date: July 16, 2017
+
+- type: report
+  authors: Shen Fei and Lokman Tsui
+  title: "Public Opinion Toward Internet Freedom in Asia: A Survey of Internet Users from 11 Jurisdictions"
+  link: https://doi.org/10.2139/ssrn.2773802
+  venue: Berkman Center Research Publication No. 2016-8
+  year: 2016
+  date: May 4, 2016
+
+# --- book reviews ---
+
+- type: review
+  authors: Timothy Garton Ash
+  title: "Free Speech: ten principles for a connected world"
+  link: https://www.tandfonline.com/doi/abs/10.1080/1369118X.2018.1505935
+  venue: "*Information, Communication & Society* 21:12"
+  year: 2018
+  pages: 1842-1843
+
+- type: review
+  authors: Guobin Yang
+  title: "The Power of the Internet in China: Citizen Activism Online"
+  venue: "*China Information* 24:2"
+  year: 2010
+  pages: 222-223
+
+- type: review
+  authors: Chin-chuan Lee (ed)
+  title: Chinese Media, Global Contexts
+  link: http://www.iias.nl/iiasn/33/Publications_ChineseMedia.pdf
+  venue: "*International Institute for Asian Studies Newsletter* 33"
+  year: 2004
+  pages: 36-37
+
+- type: review
+  authors: Steven Levy
+  title: "Crypto: How the Code Rebels Beat the Government – Saving Privacy in the Digital Age"
+  link: http://www.com.washington.edu/rccs/bookinfo.asp?BookID=132&ReviewID=156
+  venue: Resource Center for Cyberculture Studies, University of Washington
+  year: 2002

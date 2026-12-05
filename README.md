@@ -9,19 +9,23 @@ The source of lokman.org. Pushing to `main` rebuilds the site on GitHub Pages in
 | File | Address |
 | --- | --- |
 | `src/pages/index.md` | / (about) |
-| `src/pages/academic-work/index.md` | /academic-work/ |
-| `src/pages/academic-work/dissertation.md` | /academic-work/dissertation/ |
-| `src/pages/select-essays-and-other-writings/index.md` | /select-essays-and-other-writings/ |
-| `src/pages/select-essays-and-other-writings/home-away-from-home.md` | /select-essays-and-other-writings/home-away-from-home/ |
-| `src/pages/multimedia-appearances/index.md` | /multimedia-appearances/ |
+| `src/pages/research/_intro.md` and `_grants.md` | text at the top and bottom of /research/ |
+| `src/pages/research/dissertation.md` | /research/dissertation/ |
+| `src/pages/writing/index.md` | /writing/ |
+| `src/pages/writing/home-away-from-home.md` | /writing/home-away-from-home/ |
+| `src/pages/media/index.md` | /media/ |
+| `src/pages/teaching.md` | /teaching/ |
+| `src/pages/zh.md` | /zh/ (中文) |
 
 Open the file, edit the Markdown, save. Leave the block between the two `---` lines at the top alone, except `title` and `description` (the line search engines and link previews show).
 
-**Add a publication, essay or interview.** Copy an existing bullet in the right list and change it. Lists run newest first, so new items go at the top of their section. Links to pages of this site start with `/`, e.g. `[cv](/docs/2026-cv.pdf)`.
+**Add an academic publication.** Publications live in `src/data/publications.yaml`, one entry each, and the research page is built from it in date order. Copy an existing entry of the same type, change the fields, save. The field list is at the top of the file. If you make a typo, the build stops and the error names the entry and the field (e.g. `003 How Journalists Understand… venue: Required`). Add `selected: true` to show an entry on the homepage.
+
+**Add an essay or interview.** Copy an existing bullet in the right list and change it. Lists run newest first, so new items go at the top of their section. Links to pages of this site start with `/`, e.g. `[cv](/docs/2026-cv.pdf)`.
 
 **Add a file (a new CV, slides).** Put it in `public/`. Its address is its path inside `public/`: `public/docs/2026-cv.pdf` → lokman.org/docs/2026-cv.pdf. The `cv` link in the menu points to `/docs/2026-cv.pdf`; change it in the layout when a new CV goes up.
 
-**Change the menu or the footer.** Both are in `src/layouts/Page.astro`, the one layout every page uses.
+**Change the menu or the footer.** Both are in `src/layouts/Page.astro`, the one layout every page uses. Grey boxes on pages (`<div class="placeholder">`) mark text still to be written; delete the box when the text is in.
 
 **See your changes before they go live.** In Zed's terminal: `npm run dev`, then open http://localhost:4321/lokmanorgtest/ (just http://localhost:4321/ after switchover). The page updates as you save. Stop with Ctrl+C.
 
