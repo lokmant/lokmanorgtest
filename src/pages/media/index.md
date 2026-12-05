@@ -31,6 +31,8 @@ description: "Interviews and media appearances by Lokman Tsui: video, podcasts a
 
 ## news media
 
+<!-- Recent years stay open; older years are folded. To fold a year, wrap it the same way as the ones below. -->
+
 ### 2026
 
 - [Censorship and safety concerns cloud China’s plans to host science journalism conference](https://www.science.org/content/article/censorship-and-safety-concerns-cloud-china-s-plans-host-science-journalism-conference), Science (February 25, 2026)
@@ -57,7 +59,8 @@ description: "Interviews and media appearances by Lokman Tsui: video, podcasts a
 - [Hong Kong government bid to get court ban on protest song ‘Glory to Hong Kong’ will have ‘chilling’ effect, experts warn](https://www.scmp.com/news/hong-kong/politics/article/3223177/hong-kong-government-bid-get-court-ban-protest-song-glory-hong-kong-will-have-chilling-effect), SCMP (June 7, 2023)
 - [Hong Kong Asks Court to Stop Protest Anthem From Circulating Online](https://www.nytimes.com/2023/06/07/business/hong-kong-google.html), New York Times (June 7, 2023)
 
-### 2022
+<details>
+<summary>2022 (16)</summary>
 
 - [Hong Kong’s gossipy Facebook pages disappear following arrests](https://restofworld.org/2022/hong-kong-facebook-secrets-crackdown/), Rest of the World (August 29, 2022)
 - [Fears for China’s Twitter users after ethical ‘compromise’ claims](https://www.aljazeera.com/economy/2022/8/26/twitter-whistleblower-claims-raises-fears-for-china-dissidents), Al-Jazeera (August 26, 2022)
@@ -76,7 +79,10 @@ description: "Interviews and media appearances by Lokman Tsui: video, podcasts a
 - [Hong Kong's free press is being 'gutted.' Here's what the world loses](https://edition.cnn.com/2022/01/08/media/hong-kong-media-freedom-decline-intl-hnk-dst/index.html), CNN Business (January 9, 2022)
 - [How Beijing Has Muted Hong Kong's Independent Media](https://www.nytimes.com/article/hong-kong-media-muzzled.html), The New York Times (January 3, 2022)
 
-### 2021
+</details>
+
+<details>
+<summary>2021 (12)</summary>
 
 - ['Atmosphere of fear': Hong Kong students lament loss of Tiananmen statues](https://www.theguardian.com/world/2021/dec/31/atmosphere-of-fear-hong-kong-students-lament-loss-of-tiananmen-statues), The Guardian (December 31, 2021)
 - [Hong Kong Forces Tiananmen Vigil Group to Delete Online Presence](https://www.nytimes.com/2021/09/17/world/asia/hong-kong-tiananmen-square-alliance-facebook.html), The New York Times (September 17, 2021)
@@ -91,7 +97,10 @@ description: "Interviews and media appearances by Lokman Tsui: video, podcasts a
 - [Hong Kong telecoms provider blocks website for first time, citing national security law](https://www.reuters.com/article/us-hongkong-security-censorship-idUSKBN29J0V6), Reuters (January 14, 2021)
 - [A Hong Kong Website Gets Blocked, Raising Censorship Fears](https://www.nytimes.com/2021/01/09/technology/hong-kong-website-blocked.html), The New York Times (January 9, 2021)
 
-### 2020
+</details>
+
+<details>
+<summary>2020 (9)</summary>
 
 - [Hong Kong campus rocked by protest becomes 'prison' a year later](https://www.japantimes.co.jp/news/2020/11/24/asia-pacific/year-after-hong-kong-campus-siege/), Bloomberg (November 24, 2020)
 - ['There is never an end game': Hong Kong after a year of protest](https://www.aljazeera.com/features/2020/6/16/there-is-never-an-end-game-hong-kong-after-a-year-of-protest), Al-Jazeera (June 16, 2020)
@@ -103,6 +112,8 @@ description: "Interviews and media appearances by Lokman Tsui: video, podcasts a
 - [China expels US journalists in escalating media freedom row](https://www.dw.com/en/china-expels-us-journalists-in-escalating-media-freedom-row/a-52817834), Deutsche Welle (March 18, 2020)
 - [Hong Kong protests: did police use Israel's Cellebrite hacking tech to crakc protesters' smartphones?](https://www.scmp.com/week-asia/politics/article/3047164/hong-kong-protests-did-police-use-israels-cellebrite-hacking)The South China Morning Post (January 22, 2020)
 
+</details>
+
 ### 2019
 
 - [How Your Phone Betrays Democracy](https://www.nytimes.com/interactive/2019/12/21/opinion/location-data-democracy-protests.html), The New York Times (December 21, 2019)
@@ -110,6 +121,10 @@ description: "Interviews and media appearances by Lokman Tsui: video, podcasts a
 - ['The Entire System Is Designed to Suppress Us.' What the Chinese Surveillance State Means for the Rest of the World](https://time.com/5735411/china-surveillance-privacy-issues/), Time (November 21, 2019)
 - [University heads criticise government over campus battles](https://www.universityworldnews.com/post.php?story=20191120144805155), University World News (November 20, 2019)
 - [China and Taiwan clash over Wikipedia edits](https://www.bbc.com/news/technology-49921173), BBC (October 5, 2019)
+
+<details>
+<summary>more from 2019 (15)</summary>
+
 - [Hong Kong Takes Symbolic Stand Against China's High-Tech Controls](https://www.nytimes.com/2019/10/03/technology/hong-kong-china-tech-surveillance.html), The New York Times (October 3, 2019)
 - [Hong Kong protesters personal data leaked by Russian website](https://www.dw.com/en/hong-kong-protesters-personal-data-leaked-by-russian-website/a-50515519), Deutsche Welle (September 20, 2019)
 - [The new battle in Hong Kong isn't on the streets; it's in the apps](https://www.technologyreview.com/2019/09/10/102646/the-new-battle-in-hong-kong-isnt-on-the-streets-its-in-the-apps/), MIT Technology Review (September 10, 2019)
@@ -126,7 +141,10 @@ description: "Interviews and media appearances by Lokman Tsui: video, podcasts a
 - [China’s unchecked expansion of data-powered AI raises civic concerns](https://www.ft.com/content/2237a15e-0219-11e9-bf0f-53b8511afd73), Financial Times (April 25, 2019)
 - [Microsoft search engine Bing was briefly blocked in China](https://edition.cnn.com/2019/01/23/tech/bing-microsoft-china/index.html), CNN Business (January 24, 2019)
 
-### 2018
+</details>
+
+<details>
+<summary>2018 (5)</summary>
 
 - [New Zealand Rebukes Google for Airing Name of Suspect in Backpacker's Killing](https://www.nytimes.com/2018/12/14/business/media/new-zealand-grace-millane-killing-google.html), The New York Times (December 14, 2018)
 - [Google censorship plan is "not right" and "stupid," says former Google Head of Free Expression](https://theintercept.com/2018/08/10/google-censorship-plan-is-not-right-and-stupid-says-former-google-head-of-free-expression/), The Intercept (August 10, 2018)
@@ -134,7 +152,10 @@ description: "Interviews and media appearances by Lokman Tsui: video, podcasts a
 - [Chinese Classic 'Condor Heroes' Takes Wing in English](https://www.npr.org/2018/03/04/590357630/chinese-classic-condor-heroes-takes-wing-in-english), NPR (March 4, 2018)
 - [China Presses Its Internet Censorship Efforts Across the Globe](https://www.nytimes.com/2018/03/02/technology/china-technology-censorship-borders-expansion.html), The New York Times (March 2, 2018)
 
-### 2017
+</details>
+
+<details>
+<summary>2017 (7)</summary>
 
 - [China has launched another crackdown on the internet - but it's different this time](https://www.cnbc.com/2017/10/26/china-internet-censorship-new-crackdowns-and-rules-are-here-to-stay.html), CNBC (October 26, 2017)
 - [China Argues Donald Trump and U.S. Chaos Prove Democracy a Bad Idea](https://www.newsweek.com/china-argues-donald-trump-and-us-chaos-proves-democracy-bad-idea-687078), Newsweek (October 18, 2017)
@@ -144,21 +165,35 @@ description: "Interviews and media appearances by Lokman Tsui: video, podcasts a
 - [China just censored one of the world's largest messaging apps](https://www.vox.com/world/2017/7/19/15997940/china-xi-jinping-censorship-whatsapp-messaging-crackdown-online), Vox (July 19, 2017)
 - [China Disrupts WhatsApp Service in Online Clampdown](https://www.nytimes.com/2017/07/18/technology/whatsapp-facebook-china-internet.html), The New York Times (July 18, 2017)
 
-### 2016
+</details>
+
+<details>
+<summary>2016 (4)</summary>
 
 - [Mark Zuckerberg's Long March to China](https://www.technologyreview.com/2016/10/18/156783/mark-zuckerbergs-long-march-to-china/), MIT Technology Review (October 18, 2016)
 - [New app helps citizens find out what Hong Kong companies know about them](https://hongkongfp.com/2016/04/19/new-app-helps-citizens-find-out-what-hong-kong-companies-know-about-them/), Hong Kong Free Press (April 19, 2016)
 - [Beijing Seeks to Tighten Reins on Websites in China](https://www.nytimes.com/2016/03/30/technology/china-internet-censorship.html), The New York Times (March 29, 2016)
 - [China Tries Its Hand at Pre-Crime](https://www.bloomberg.com/news/articles/2016-03-03/china-tries-its-hand-at-pre-crime#xj4y7vzkg), Bloomberg (March 3, 2016)
 
-### 2015
+</details>
+
+<details>
+<summary>2015 (1)</summary>
 
 - [China Appears to Attack GitHub by Diverting Web Traffic](https://www.nytimes.com/2015/03/31/technology/china-appears-to-attack-github-by-diverting-web-traffic.html), The New York Times (March 30, 2015)
 
-### 2014
+</details>
+
+<details>
+<summary>2014 (1)</summary>
 
 - [In Hong Kong's protests, technology is a battlefield](https://qz.com/274973/in-hong-kongs-protests-technology-is-a-battlefield/), Quartz (October 2, 2014)
 
-### 2008
+</details>
+
+<details>
+<summary>2008 (1)</summary>
 
 - [Beyond the 'Wall'](https://www.wsj.com/articles/BL-CJB-186), Wall Street Journal (June 13, 2008)
+
+</details>
