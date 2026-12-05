@@ -10,20 +10,6 @@ description: "Interviews and media appearances by Lokman Tsui: video, podcasts a
 <a href="#videos">videos</a>
 <a href="#podcasts">podcasts</a>
 <a href="#news-media">news media</a>
-<a href="#2026">2026</a>
-<a href="#2025">2025</a>
-<a href="#2024">2024</a>
-<a href="#2023">2023</a>
-<a href="#2022">2022</a>
-<a href="#2021">2021</a>
-<a href="#2020">2020</a>
-<a href="#2019">2019</a>
-<a href="#2018">2018</a>
-<a href="#2017">2017</a>
-<a href="#2016">2016</a>
-<a href="#2015">2015</a>
-<a href="#2014">2014</a>
-<a href="#2008">2008</a>
 </nav>
 
 ## videos
@@ -51,7 +37,7 @@ description: "Interviews and media appearances by Lokman Tsui: video, podcasts a
 
 ## news media
 
-<!-- Each year shows its first five entries; the rest sit in a fold below them. To show more, move lines above the <details> line. -->
+<!-- Each year shows its first five entries; when three or more are left over, they sit in a fold below them. To show more, move lines above the <details> line. -->
 
 ### 2026
 
@@ -70,12 +56,7 @@ description: "Interviews and media appearances by Lokman Tsui: video, podcasts a
 - [Hong Kong protest anthem removed by distributor after court injunction](https://www.reuters.com/world/china/hong-kong-protest-anthem-removed-by-distributor-after-court-injunction-2024-05-24/), Reuters (May 25, 2024)
 - [YouTube Blocks Access to Protest Anthem in Hong Kong](https://www.nytimes.com/2024/05/14/business/youtube-glory-to-hong-kong.html), The New York Times (May 14, 2024)
 
-<details>
-<summary>more from 2024 (1)</summary>
-
 - [Hong Kong Court Bans Democracy Song, Calling It a ‘Weapon’](https://www.nytimes.com/2024/05/08/business/glory-to-hong-kong-court-ruling.html), The New York Times (May 8, 2024)
-
-</details>
 
 ### 2023
 
@@ -194,13 +175,8 @@ description: "Interviews and media appearances by Lokman Tsui: video, podcasts a
 - [China Blocks Whatsapp, Broadening Online Censorship](https://www.nytimes.com/2017/09/25/business/china-whatsapp-blocked.html), The New York Times (September 25, 2017)
 - [China Whatsapp crackdown only scratches surface of worsening internet censorship](https://edition.cnn.com/2017/07/21/asia/china-internet-censorship/index.html), CNN (July 21, 2017)
 
-<details>
-<summary>more from 2017 (2)</summary>
-
 - [China just censored one of the world's largest messaging apps](https://www.vox.com/world/2017/7/19/15997940/china-xi-jinping-censorship-whatsapp-messaging-crackdown-online), Vox (July 19, 2017)
 - [China Disrupts WhatsApp Service in Online Clampdown](https://www.nytimes.com/2017/07/18/technology/whatsapp-facebook-china-internet.html), The New York Times (July 18, 2017)
-
-</details>
 
 ### 2016
 

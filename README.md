@@ -9,7 +9,7 @@ The source of lokman.org. Pushing to `main` rebuilds the site on GitHub Pages in
 | File | Address |
 | --- | --- |
 | `src/pages/index.md` | / (about) |
-| `src/pages/research/_intro.md` and `_grants.md` | text at the top and bottom of /research/ |
+| `src/pages/research/_grants.md` and `_note.md` | grants and closing line at the bottom of /research/ |
 | `src/pages/research/dissertation.md` | /research/dissertation/ |
 | `src/pages/writing/index.md` | /writing/ |
 | `src/pages/writing/home-away-from-home.md` | /writing/home-away-from-home/ |
@@ -21,7 +21,7 @@ Open the file, edit the Markdown, save. Leave the block between the two `---` li
 
 **Add an academic publication.** Publications live in `src/data/publications.yaml`, one entry each, and the research page is built from it in date order. Copy an existing entry of the same type, change the fields, save. The field list is at the top of the file. If you make a typo, the build stops and the error names the entry and the field (e.g. `003 How Journalists Understand… venue: Required`). Add `selected: true` to show an entry on the homepage.
 
-**Add an essay or interview.** Copy an existing bullet in the right list and change it. On the media page each year shows its first five entries and folds the rest inside a `<details>` block; put new items at the top of their year. Lists run newest first, so new items go at the top of their section. Links to pages of this site start with `/`, e.g. `[cv](/docs/2026-cv.pdf)`.
+**Add an essay or interview.** Copy an existing bullet in the right list and change it. On the media page each year shows its first five entries and, when three or more are left over, folds them inside a `<details>` block; put new items at the top of their year. Lists run newest first, so new items go at the top of their section. Links to pages of this site start with `/`, e.g. `[cv](/docs/2026-cv.pdf)`.
 
 **Add a file (a new CV, slides).** Put it in `public/`. Its address is its path inside `public/`: `public/docs/2026-cv.pdf` → lokman.org/docs/2026-cv.pdf. The `cv` link in the menu points to `/docs/2026-cv.pdf`; change it in the layout when a new CV goes up.
 
