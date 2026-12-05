@@ -1,10 +1,10 @@
 ---
 // The research page. The publication lists come from src/data/publications.yaml;
-// the text at the top and the grants at the bottom are in the two _*.md files next to this one.
+// the grants and the closing line are in _grants.md and _note.md next to this one.
 import Page from '../../layouts/Page.astro';
 import Publication from '../../components/Publication.astro';
 import { getCollection } from 'astro:content';
-import { Content as Intro } from './_intro.md';
+import { Content as Note } from './_note.md';
 import { Content as Grants } from './_grants.md';
 
 const all = (await getCollection('publications')).map((e) => e.data);
@@ -32,7 +32,6 @@ const frontmatter = {
     {sections.map(([heading]) => <a href={`#${slug(heading)}`}>{heading}</a>)}
     <a href="#research-grants">research grants</a>
   </nav>
-  <Intro />
   {sections.map(([heading, type]) => (
     <>
       <h2 id={slug(heading)}>{heading}</h2>
@@ -41,4 +40,5 @@ const frontmatter = {
   ))}
   <h2 id="research-grants">research grants</h2>
   <Grants />
+  <Note />
 </Page>

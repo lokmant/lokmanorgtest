@@ -9,7 +9,7 @@ The source of lokman.org. Pushing to `main` rebuilds the site on GitHub Pages in
 | File | Address |
 | --- | --- |
 | `src/pages/index.md` | / (about) |
-| `src/pages/research/_intro.md` and `_grants.md` | text at the top and bottom of /research/ |
+| `src/pages/research/_grants.md` and `_note.md` | grants and closing line at the bottom of /research/ |
 | `src/pages/research/dissertation.md` | /research/dissertation/ |
 | `src/pages/writing/index.md` | /writing/ |
 | `src/pages/writing/home-away-from-home.md` | /writing/home-away-from-home/ |
